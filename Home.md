@@ -2,11 +2,13 @@ This wiki will be expanded more in the future.  For now, it just contains usage.
 
 ## Usage
 
-* Single-player:  `java -jar desktop-0.0-demo2.jar --single`
-  * Client can be found here:  https://github.com/jmdisher/OctoberPlains/releases/tag/v0.0-demo2
+* Single-player:  `java -jar desktop-0.0-demo5.jar --single`
+  * Client can be found here:  https://github.com/jmdisher/OctoberPlains/releases/tag/v0.0-demo5
   * NOTE:  Even single-player is technically running a multi-player server (which others can join) on port 5678
-* Multi-player:  `java -jar desktop-0.0-demo2.jar --multi HOSTNAME PORT`
-  * Server can be found here:  https://github.com/jmdisher/OctoberProject/releases/tag/v0.0-demo2
+* Multi-player:  `java -jar desktop-0.0-demo5.jar --multi USER_NAME HOSTNAME PORT`
+  * `USER_NAME` can be anything, but must be unique in a single server instance (this allows you to reconnect as the same user)
+  * `HOSTNAME` can be a name or IP while `PORT` is just the port number
+  * Server can be found here:  https://github.com/jmdisher/OctoberProject/releases/tag/v0.0-demo5
 
 ## Controls
 
