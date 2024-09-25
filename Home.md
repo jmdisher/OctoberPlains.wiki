@@ -25,4 +25,7 @@ This wiki will be expanded more in the future.  For now, it just contains usage.
 * right-click on a crafting station to open its inventory and crafting interface
   * if the block requires fuel (like a furnace), press `F` to toggle between the inventory and fuel inventory
 * right-click on a creature to use the item on it (currently only works with wheat used on cows to put them into "love mode")
+* right-click on a block to use the selected item on it, where applicable (bucket on water, full bucket on air, fertilizer on crops, etc)
 * hold `Q` to select the block 1 layer up, `Z` to select the block 1 layer down
+* numbers `1` through `9` to select hotbar slot
+  * when in inventory screen, click on an inventory item to select it in that hotbar slot
